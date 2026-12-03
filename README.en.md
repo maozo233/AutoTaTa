@@ -2,6 +2,13 @@
 <h1 align="center">AutoTaTa</h1>
 <p align="center">An unofficial automation tool for 塔塔冒险队, played on an Android emulator on Windows.<br />Connect via ADB or the MuMu SDK for lineup deployment, treasure hunting, rafting and fishing.</p>
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong> &nbsp;·&nbsp; <a href="#interactions">Interactions</a> &nbsp;·&nbsp; <a href="docs/KNOWN_ISSUES.en.md">Known issues</a></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-0.2.36-4285F4" alt="Version: 0.2.36" />
+  <img src="https://img.shields.io/badge/Status-Archived-71717A" alt="Status: Archived" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-4CAF50" alt="License: PolyForm Noncommercial 1.0.0" /></a>
+  <img src="https://img.shields.io/badge/Stack-Python%20%7C%20PySide6-18181B" alt="Stack: Python | PySide6" />
+  <img src="https://img.shields.io/badge/Platform-Windows-526075" alt="Platform: Windows" />
+</p>
 
 <p align="center"><a href="docs/media/home.png"><picture><source media="(max-width: 600px)" srcset="docs/media/window-home.svg" /><img src="docs/media/cover-en.svg" width="75%" alt="Full AutoTaTa home window with entries for Lineup, Fishing, Treasure and Rafting" /></picture></a></p>
 
