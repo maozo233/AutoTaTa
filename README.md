@@ -2,6 +2,13 @@
 <h1 align="center">AutoTaTa</h1>
 <p align="center">《塔塔冒险队》的非官方自动化工具，配合 Windows 上的安卓模拟器使用。<br />通过 ADB 或 MuMu SDK 连接模拟器，辅助上阵、寻宝、漂流和钓鱼。</p>
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="#交互演示">交互演示</a> &nbsp;·&nbsp; <a href="docs/KNOWN_ISSUES.md">已知问题</a></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-0.2.36-4285F4" alt="Version: 0.2.36" />
+  <img src="https://img.shields.io/badge/Status-Archived-71717A" alt="Status: Archived" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-4CAF50" alt="License: PolyForm Noncommercial 1.0.0" /></a>
+  <img src="https://img.shields.io/badge/Stack-Python%20%7C%20PySide6-18181B" alt="Stack: Python | PySide6" />
+  <img src="https://img.shields.io/badge/Platform-Windows-526075" alt="Platform: Windows" />
+</p>
 
 <p align="center"><a href="docs/media/home.png"><picture><source media="(max-width: 600px)" srcset="docs/media/window-home.svg" /><img src="docs/media/cover-zh.svg" width="75%" alt="AutoTaTa 主页，完整展示一键上阵、自动钓鱼、寻宝辅助和漂流大赛四个入口" /></picture></a></p>
 
