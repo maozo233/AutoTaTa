@@ -28,9 +28,9 @@ Each of the four loops opens on the full 0.2.36 window and follows one action. A
 
 ### Lineup · Deploy a team from a shared formation
 
-Paste a screenshot from a guide or a formation shared by another player. AutoTaTa identifies characters by their appearance at different evolution stages and reads their positions. It checks the team already on the board, keeps characters that are in place, withdraws unwanted characters blocking a destination, moves retained characters to their target tiles, withdraws any remaining extras and fills the gaps from inventory. If the exact stage is missing, a character from the same evolution line can stand in.
+Paste a guide screenshot or a shared formation. AutoTaTa identifies characters across evolution stages and reads their target positions, keeping characters already in place, repositioning retained units, and filling gaps from inventory—substituting from the same evolution line when an exact stage is missing.
 
-A question mark flags an uncertain match. Once the run has stopped, select the tile to choose a character or mark it empty. The loop shows the player clearing the tenth tile.
+A question mark flags an uncertain match. Once the run stops, select the tile to pick a character or mark it empty. The loop shows clearing the tenth tile.
 
 <p align="center"><a href="docs/media/interaction-lineup.png"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/media/window-lineup.svg" /><img src="docs/media/interaction-lineup.svg" width="383" alt="The rightmost question mark in row two opens the editor. Choosing Set empty clears that tile." /></picture></a></p>
 
@@ -52,7 +52,7 @@ Players can change the boat multiplier during a run. The new setting applies bef
 
 ### Fishing · Set a rod budget and share baiting duties
 
-The assistant casts and plays the fish automatically. With automatic baiting enabled, it checks the rod grade and current luck to decide whether to scatter bait for the team. When luck falls short, it gives teammates time to act. If they restore full luck, it skips its turn. If luck is still low when the wait ends, it checks the local bait supply and budget before scattering more.
+The assistant casts and plays fish automatically. With automatic baiting enabled, it checks rod grade and current luck; when luck is low, it waits for teammates to restore it first and only scatters local bait within budget if the wait times out.
 
 Rod and bait use are tracked separately. The demo changes the rod budget from 0 (unlimited) to 30. The counter below updates to 0 / 30 rods used.
 
@@ -66,7 +66,7 @@ Rod and bait use are tracked separately. The demo changes the rod budget from 0 
 
 ## Design & implementation
 
-AutoTaTa explores how AI can contribute to product design and development. The designer defined the scope, interaction flows and visual system. Starting from an AI draft, the designer revised layouts, typography and component states in Figma, then checked them in the running Windows app. AI assisted with QML and Python implementation, failure analysis and regression checks. The designer reviewed the outcomes and decided where uncertainty should interrupt automation. [Design process (Chinese)](docs/DESIGN_AND_AI.md)
+The designer defined the product scope, interaction flows, and visual system—revising AI drafts in Figma and verifying layouts in the running Windows app. AI assisted with QML and Python implementation, failure analysis, and regression checks, while the designer reviewed outcomes and decided where uncertainty should interrupt automation. [Design process (Chinese)](docs/DESIGN_AND_AI.md)
 
 The UI uses Qt Quick and PySide6. Local image matching and OCR read the game screen. Lineup deployment checks character identity, position and count. The treasure solver enumerates layouts consistent with the player's marks and labels its results as estimates when it switches to sampling. [UI components](assets/ui) · [Lineup implementation](lineup) · [Treasure solver](treasure/solver.py)
 
