@@ -4,7 +4,7 @@
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="#交互演示">交互演示</a> &nbsp;·&nbsp; <a href="#设计与工程取舍">设计与工程取舍</a> &nbsp;·&nbsp; <a href="#快速启动与限制">快速启动与限制</a> &nbsp;·&nbsp; <a href="docs/KNOWN_ISSUES.md">已知问题</a></p>
 <p align="center">
   <img src="https://img.shields.io/badge/Version-0.2.36-4285F4" alt="Version: 0.2.36" />
-  <img src="https://img.shields.io/badge/Status-Archived-71717A" alt="Status: Archived" />
+  <img src="https://img.shields.io/badge/Maintenance-Stopped-71717A" alt="Maintenance: Stopped" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-4CAF50" alt="License: PolyForm Noncommercial 1.0.0" /></a>
   <img src="https://img.shields.io/badge/Stack-Python%20%7C%20PySide6-18181B" alt="Stack: Python | PySide6" />
   <img src="https://img.shields.io/badge/Platform-Windows-526075" alt="Platform: Windows" />
@@ -17,7 +17,7 @@
 照着攻略排阵，往往要在截图和模拟器之间来回切换，逐只翻库存、核对站位。钓鱼要守着浮漂，漂流每轮又要从相同的奖励里挑一次。AutoTaTa 让玩家用一张图指定阵容，提前排好想要的奖励、定好消耗上限——少查几遍攻略，少点几轮重复按钮，把时间留给真正的冒险。
 
 > [!IMPORTANT]
-> **前置依赖与维护状态**：本项目运行期需配合 Windows 上的安卓模拟器，通过 [Android Platform Tools ADB](https://developer.android.com/tools/releases/platform-tools) 或 [MuMu 模拟器](https://mumu.163.com/) SDK 连接游戏画面。项目已于 **2026-10-28** 停止维护并归档于 `0.2.36`，仅作为源码与设计工程记录保留；不提供整合安装包，也不保证兼容后续游戏与模拟器版本。详见 [维护记录](docs/MAINTENANCE.md)。
+> **前置依赖与维护状态**：本项目运行期需配合 Windows 上的安卓模拟器，通过 [Android Platform Tools ADB](https://developer.android.com/tools/releases/platform-tools) 或 [MuMu 模拟器](https://mumu.163.com/) SDK 连接游戏画面。项目已于 **2026-10-28** 停止维护并冻结于 `0.2.36`，仅作为源码与设计工程记录保留；不提供整合安装包，也不保证兼容后续游戏与模拟器版本。详见 [维护记录](docs/MAINTENANCE.md)。
 
 **Windows · 0.2.36 · 已停止维护**　点击任一窗口可查看原图。
 
@@ -108,14 +108,14 @@ python -m unittest tests.test_treasure_solver tests.test_treasure_enumeration
 
 - **为什么仓库里没有 `.exe` 安装包和游戏识别模板？** 为遵守版权与第三方素材边界，游戏美术资源、识别模板、现场截图样本与部分闭源运行依赖未随仓库分发；仓库仅公开源码、QML 组件体系与可独立运行的寻宝求解测试。
 - **一键上阵提示截图不完整怎么办？** 5×5 与 3×4 阵容图必须保留完整己方场地。大截图可裁掉敌方与底部按钮，但若五行棋盘已经缺少整行，哪怕该行为空行，也需重新截取完整场地。
-- **还能在最新版游戏或模拟器上继续使用吗？** 项目最后一次功能维护为 `2026-10-24`，`2026-10-28` 冻结于 `0.2.36` 并归档；兼容性仅以当时版本为限，Issues 已关闭且无后续修复排期。
+- **还能在最新版游戏或模拟器上继续使用吗？** 项目最后一次功能维护为 `2026-10-24`，`2026-10-28` 停止维护并冻结于 `0.2.36`；兼容性仅以当时版本为限，Issues 已关闭且无后续修复排期。
 
 </details>
 
 ## 许可与边界
 
-作者有权授权的人工与 AI 协作创作部分均适用 **PolyForm Noncommercial 1.0.0**。商业性使用须另获许可，使用时须依许可原文保留相应声明。本项目为非官方个人工具，第三方软件、字体、商标及截图中的游戏美术均保留各自权利。
+作者有权授权的人工与 AI 协作创作部分均采用 **PolyForm Noncommercial 1.0.0**（非商业源码可见许可，非 OSI 开源协议）。商业性使用须另获许可，使用或再分发时须保留许可原文及 `Required Notice: Copyright 2026 maozo (https://github.com/maozo233)`。本项目为非官方个人工具且已冻结于 `0.2.36`，不提供安装包、兼容性保证或技术支持；第三方软件、字体、商标及截图中的游戏美术均保留各自权利。
 
-[许可证](LICENSE) · [授权范围](docs/legal/LICENSE_SCOPE.md) · [第三方说明](docs/legal/THIRD_PARTY_NOTICES.md) · [免责声明](docs/legal/DISCLAIMER.md)
+[许可证](LICENSE) · [声明](NOTICE.md) · [授权范围](docs/legal/LICENSE_SCOPE.md) · [第三方说明](docs/legal/THIRD_PARTY_NOTICES.md) · [免责声明](docs/legal/DISCLAIMER.md)
 
 <!-- 如恢复作品集与联系入口，请在此另起二级标题。 -->

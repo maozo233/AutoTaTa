@@ -4,7 +4,7 @@
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong> &nbsp;·&nbsp; <a href="#interactions">Interactions</a> &nbsp;·&nbsp; <a href="#design--engineering-trade-offs">Design & Engineering</a> &nbsp;·&nbsp; <a href="#quick-start--limitations">Quick Start & Limits</a> &nbsp;·&nbsp; <a href="docs/KNOWN_ISSUES.en.md">Known Issues</a></p>
 <p align="center">
   <img src="https://img.shields.io/badge/Version-0.2.36-4285F4" alt="Version: 0.2.36" />
-  <img src="https://img.shields.io/badge/Status-Archived-71717A" alt="Status: Archived" />
+  <img src="https://img.shields.io/badge/Maintenance-Stopped-71717A" alt="Maintenance: Stopped" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-4CAF50" alt="License: PolyForm Noncommercial 1.0.0" /></a>
   <img src="https://img.shields.io/badge/Stack-Python%20%7C%20PySide6-18181B" alt="Stack: Python | PySide6" />
   <img src="https://img.shields.io/badge/Platform-Windows-526075" alt="Platform: Windows" />
@@ -17,7 +17,7 @@
 Copying a formation means switching between a guide and the emulator, finding each character in the inventory, and checking its position. Fishing keeps players watching the float, while rafting asks them to pick from the same rewards round after round. With AutoTaTa, players supply a formation image, rank preferred rewards, and set spending limits up front—fewer trips back to the guide, fewer repetitive clicks, and more time for the adventure itself.
 
 > [!IMPORTANT]
-> **Prerequisites & Maintenance Status**: Runtime automation depends on a Windows Android emulator connected via [Android Platform Tools ADB](https://developer.android.com/tools/releases/platform-tools) or the [MuMu Emulator](https://mumu.163.com/) SDK. Maintenance ended on **October 28, 2026** and the repository is archived at `0.2.36` as a source and design-engineering record. No bundled installer is distributed, and compatibility with newer game or emulator versions is unverified. See [Maintenance record](docs/MAINTENANCE.md).
+> **Prerequisites & Maintenance Status**: Runtime automation depends on a Windows Android emulator connected via [Android Platform Tools ADB](https://developer.android.com/tools/releases/platform-tools) or the [MuMu Emulator](https://mumu.163.com/) SDK. Maintenance ended on **October 28, 2026** and the project is frozen at `0.2.36` as a source and design-engineering record. No bundled installer is distributed, and compatibility with newer game or emulator versions is unverified. See [Maintenance record](docs/MAINTENANCE.md).
 
 **Windows · 0.2.36 · Maintenance ended**　Select a window to view it at full resolution.
 
@@ -108,14 +108,14 @@ Across 25 deduplicated source images collected from 40 records on two machines, 
 
 - **Why are there no `.exe` installers or recognition templates in the repository?** To respect third-party copyright and asset boundaries, game artwork, recognition templates, field captures, and proprietary runtime dependencies are omitted. The repository focuses on source code, QML components, and standalone solver tests.
 - **Why does Lineup reject my cropped formation screenshot?** Both 5×5 and 3×4 formations must include the full friendly board. Opponents and bottom buttons may be cropped out, but if an entire row is missing from a five-row board—even an empty row—the screenshot must be retaken.
-- **Does `0.2.36` still work with current game or emulator releases?** The last functional update was on **October 24, 2026**, and the project was archived on **October 28, 2026**. Compatibility is limited to the game and emulator versions from that period, with Issues closed and no further updates planned.
+- **Does `0.2.36` still work with current game or emulator releases?** The last functional update was on **October 24, 2026**, and the project was frozen on **October 28, 2026**. Compatibility is limited to the game and emulator versions from that period, with Issues closed and no further updates planned.
 
 </details>
 
 ## License & Boundaries
 
-Human and AI-assisted contributions that the author can license are covered by **PolyForm Noncommercial 1.0.0**. Commercial use requires separate permission, and any use must retain the license and required notices. This is an unofficial personal tool; third-party software, fonts, trademarks, and game artwork visible in screenshots retain their respective rights.
+Human and AI-assisted contributions that the author can license are covered by **PolyForm Noncommercial 1.0.0** (source-available, noncommercial; not an OSI open-source license). Commercial use requires separate permission, and any use or redistribution must retain the license text and `Required Notice: Copyright 2026 maozo (https://github.com/maozo233)`. This is an unofficial personal project frozen at `0.2.36` with no bundled installers, compatibility guarantees, or support; third-party software, fonts, trademarks, and game artwork visible in screenshots retain their respective rights.
 
-[License](LICENSE) · [Scope](docs/legal/LICENSE_SCOPE.md) · [Third-party notices](docs/legal/THIRD_PARTY_NOTICES.md) · [Disclaimer](docs/legal/DISCLAIMER.md)
+[License](LICENSE) · [Notice](NOTICE.md) · [Scope](docs/legal/LICENSE_SCOPE.md) · [Third-party notices](docs/legal/THIRD_PARTY_NOTICES.md) · [Disclaimer](docs/legal/DISCLAIMER.md)
 
 <!-- If the portfolio and contact links return, give them their own level-two heading here. -->
